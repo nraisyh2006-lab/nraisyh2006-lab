@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/nraisyh2006-lab/nraisyh2006-lab/main/assets/banner.svg" alt="Welcome to my portfolio - Nur Aisyah Binti Md Yusof" width="100%" />
+  <img src="assets/garden-banner.svg" alt="Welcome to my portfolio - Nur Aisyah Binti Md Yusof" width="100%" />
 
   <br>
 
@@ -180,18 +180,14 @@
 
 <!-- ✉️ CONTACT -->
 <div align="center">
-  <img id="-contact" src="https://capsule-render.vercel.app/api?type=soft&color=F29BB2&height=65&section=header&text=Contact&fontSize=24&fontColor=FFFFFF&fontAlignY=50" alt="Contact" />
+  <img id="-contact" src="https://capsule-render.vercel.app/api?type=soft&color=F29BB2&height=65&section=header&text=Contact&fontSize=24&fontColor=FFFFFF&fontAlignY=50" alt="Contact" width="100%" />
 
   <p>
-    <a href="mailto:nr.aisyh2006@gmail.com"><img src="https://img.shields.io/badge/Email-nr.aisyh2006%40gmail.com-F29BB2?style=for-the-badge&logo=gmail&logoColor=white&labelColor=FFF3D6" alt="Email" /></a>
-    &nbsp;
-    <a href="https://github.com/nraisyh2006-lab"><img src="https://img.shields.io/badge/GitHub-nraisyh2006--lab-FFE89E?style=for-the-badge&logo=github&logoColor=5D4037&labelColor=FFF3D6" alt="GitHub" /></a>
-    &nbsp;
-    <a href="https://github.com/nraisyh2006-lab/nraisyh2006-lab/blob/main/LINKEDIN_PROFILE_URL_HERE"><img src="https://img.shields.io/badge/LinkedIn-Nur_Aisyah_Binti_Md_Yusof-F7B7C5?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=FFF3D6" alt="LinkedIn" /></a>
+    <img src="assets/details-card.svg" alt="Contact Card" width="100%" />
   </p>
 
-  <img src="https://capsule-render.vercel.app/api?type=soft&color=F29BB2&height=30&section=footer" alt="Contact Footer" />
-
+  <img src="https://capsule-render.vercel.app/api?type=soft&color=F29BB2&height=55&section=footer&text=Thank%20You%20%E2%99%A5&fontSize=20&fontColor=FFFFFF&fontAlignY=50" alt="Thank You" width="100%" />
+</div>
   <br>
-  <sub>Thank You ♥</sub>
+  <sub>
 </div>
