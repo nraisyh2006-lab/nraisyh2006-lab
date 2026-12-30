@@ -1,153 +1,234 @@
-<img width="1402" height="1122" alt="image" src="https://github.com/user-attachments/assets/83a462bd-37e3-4f99-8c71-999fb9fcc8de" /> Hi! my name is nur aisyah <3 👋
-
-<!--
-**nraisyh2006-lab/nraisyh2006-lab** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
 <div align="center">
 
-# 🍓 NUR AISYAH BINTI MD YUSOF
+<img src="https://capsule-render.vercel.app/api?type=soft&color=FCE7A8,FFD6E0&height=200&section=header&text=Nur%20Aisyah%20Binti%20Md%20Yusof&fontSize=35&fontColor=76545A&animation=fadeIn&fontAlignY=45" width="100%"/>
 
-### NETWORK & SECURITY STUDENT | UTM
+<br>
+
+<table>
+<tr>
+<td align="center" width="100%">
+
+# 🍓 HELLO, I'M AISYAH!
+
+### Network & Security Student @ UTM
 
 <p>
-  <a href="https://github.com/nraisyah2006-lab">
-    <img src="https://img.shields.io/badge/GitHub-nraisyah2006--lab-8C6A52?style=for-the-badge&logo=github&logoColor=white">
-  </a>
-  <img src="https://img.shields.io/badge/UTM-Network%20%26%20Security-E8A0B5?style=for-the-badge">
-  <img src="https://img.shields.io/badge/Dean's%20List-CGPA%203.94-F2CE72?style=for-the-badge">
+  <img src="https://img.shields.io/badge/Cybersecurity-Enthusiast-D98BA5?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/UTM-Student-F2D27A?style=for-the-badge"/>
 </p>
+
+---
+
+Welcome to my GitHub space!
+
+I am a Network and Security student at Universiti Teknologi Malaysia (UTM), passionate about technology, cybersecurity, and software development.
+
+I enjoy learning new things, exploring technical challenges, and building projects that help me improve my skills.
+
+**Currently interested in:**
+Cybersecurity • Penetration Testing • Cloud Computing • Digital Forensics
+
+<br>
+
+<a href="mailto:nr.aisyh2006@gmail.com">
+<img src="https://img.shields.io/badge/CONTACT%20ME-E8A0B5?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+<a href="https://github.com/nraisyah2006-lab">
+<img src="https://img.shields.io/badge/MY%20GITHUB-8C6A52?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</td>
+</tr>
+</table>
 
 </div>
 
 ---
 
-# 👩🏻‍💻 ABOUT ME
-
-I am a Network and Security student at Universiti Teknologi Malaysia (UTM), passionate about technology, cybersecurity, and software development.
-
-I am interested in **Penetration Testing, Cloud Computing, and Digital Forensics**. I enjoy exploring new technologies, solving technical problems, and developing my skills through academic projects and practical experience.
-
----
+<div align="center">
 
 # 🎓 EDUCATION
 
-### Universiti Teknologi Malaysia (UTM)
+</div>
 
-**Field:** Network and Security
+<table>
+<tr>
+<td width="100%">
 
-**Achievement:** Dean's List — Semester 1
+### Universiti Teknologi Malaysia
 
-**CGPA:** 3.94
+**Network and Security**
+
+🏆 Dean's List — Semester 1
+
+⭐ CGPA: 3.94
+
+</td>
+</tr>
+</table>
 
 ---
+
+<div align="center">
 
 # 💻 TECHNICAL SKILLS
 
-| Programming | Tools & Other Skills |
-|---|---|
-| C++ | Microsoft Office |
-| SQL | Technical Documentation |
-| Networking | Communication |
-| Network Security | Teamwork |
+</div>
+
+<table>
+<tr>
+<td align="center" width="50%">
+
+### Programming
+
+C++  
+SQL
+
+</td>
+<td align="center" width="50%">
+
+### Other Skills
+
+Networking  
+Microsoft Office  
+Technical Documentation  
+Communication & Teamwork
+
+</td>
+</tr>
+</table>
 
 ---
 
-# 🚀 PROJECTS
+<div align="center">
 
-### 🥇 ReCraft System Website
+# 🚀 MY PROJECTS
+
+</div>
+
+<table>
+<tr>
+<td width="50%">
+
+### 🍓 ReCraft System Website
+
 **Competition Project**
 
-Website development project related to recycled creative products.
+Website system related to recycled creative products.
 
-### 🧺 Laundry Booking System
+</td>
+<td width="50%">
+
+### 🍰 Laundry Booking System
+
 **C++ Programming**
 
-A laundry booking system developed using C++ programming concepts.
+A laundry booking system developed using C++.
 
-### 🌐 Faculty of Computing Building Network
+</td>
+</tr>
+<tr>
+<td width="50%">
+
+### 🌐 FC Building Network
+
 **Networking Project**
 
-Network planning and configuration for a Faculty of Computing building.
+Network planning and configuration for a faculty building.
+
+</td>
+<td width="50%">
 
 ### 🚌 UTM Transportation System
-**System Analysis and Design**
 
-A system analysis and design project focused on university transportation.
+**System Analysis & Design**
+
+A university transportation system analysis and design project.
+
+</td>
+</tr>
+<tr>
+<td colspan="2" align="center">
 
 ### ⚡ Lift Circuit
+
 **Digital Logic**
 
-A digital logic project involving lift circuit design and logic implementation.
+Digital logic project involving lift circuit design.
+
+</td>
+</tr>
+</table>
 
 ---
 
-# 💼 WORK EXPERIENCE
+<div align="center">
+
+# 💼 EXPERIENCE
+
+</div>
+
+<table>
+<tr>
+<td align="center" width="33%">
 
 ### Zurista
+
 Part-Time Staff
 
+</td>
+<td align="center" width="33%">
+
 ### Baskin Robbins
+
 Staff
 
+</td>
+<td align="center" width="33%">
+
 ### Data Entry
+
 Data Entry Assistant
 
+</td>
+</tr>
+</table>
+
 ---
+
+<div align="center">
 
 # 🔐 RESEARCH INTERESTS
 
-<p>
-<img src="https://img.shields.io/badge/Cybersecurity-E8A0B5?style=for-the-badge">
-<img src="https://img.shields.io/badge/Penetration%20Testing-F2CE72?style=for-the-badge">
-<img src="https://img.shields.io/badge/Cloud%20Computing-D9B5A5?style=for-the-badge">
-<img src="https://img.shields.io/badge/Digital%20Forensics-8C6A52?style=for-the-badge">
-</p>
+<img src="https://img.shields.io/badge/Cybersecurity-E8A0B5?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Penetration%20Testing-F2CE72?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Cloud%20Computing-D9B5A5?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Digital%20Forensics-8C6A52?style=for-the-badge"/>
 
 ---
 
 # 🌷 LANGUAGES
 
-- Malay
-- English
-- Mandarin
+Malay • English • Mandarin
 
 ---
 
-# 📊 GITHUB STATISTICS
+# 📊 GITHUB STATS
 
-<div align="center">
-
-<img width="80%" src="https://github-readme-stats.vercel.app/api?username=nraisyah2006-lab&show_icons=true&title_color=D97991&icon_color=E8A0B5&text_color=8C6A52&bg_color=FFF8E7&border_color=F2CE72&hide_border=false&rank_icon=github" />
+<img src="https://github-readme-stats.vercel.app/api?username=nraisyah2006-lab&show_icons=true&bg_color=FFF8E7&title_color=D97991&icon_color=E8A0B5&text_color=8C6A52&border_color=F2CE72"/>
 
 <br>
 
-<img width="80%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nraisyah2006-lab&layout=compact&title_color=D97991&text_color=8C6A52&bg_color=FFF8E7&border_color=F2CE72" />
-
-</div>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nraisyah2006-lab&layout=compact&bg_color=FFF8E7&title_color=D97991&text_color=8C6A52&border_color=F2CE72"/>
 
 ---
 
-# 📬 CONTACT ME
-
-<p align="center">
-
-<a href="mailto:nr.aisyh2006@gmail.com">
-<img src="https://img.shields.io/badge/Email-Contact%20Me-E8A0B5?style=for-the-badge&logo=gmail&logoColor=white">
-</a>
-
-<a href="https://github.com/nraisyah2006-lab">
-<img src="https://img.shields.io/badge/GitHub-Visit%20Profile-8C6A52?style=for-the-badge&logo=github&logoColor=white">
-</a>
-
-</p>
-
-<div align="center">
-
 ### ✨ Learning • Building • Growing ✨
 
-*Thank you for visiting my profile!*
-
 </div>
+
+
 
 
 
