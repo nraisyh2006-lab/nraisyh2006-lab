@@ -42,9 +42,9 @@
 
   <defs>
     <linearGradient id="sky" x1="0" y1="0" x2="0" y2="310" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#FFF9E6" />
-      <stop offset="65%" stop-color="#FFF3D6" />
-      <stop offset="100%" stop-color="#FDE8EA" />
+      <stop offset="0%" stop-color="#F8BBD0" />
+      <stop offset="55%" stop-color="#FFE0E9" />
+      <stop offset="100%" stop-color="#FFF3B0" />
     </linearGradient>
     <clipPath id="roundCard">
       <rect x="8" y="8" width="884" height="294" rx="28" />
