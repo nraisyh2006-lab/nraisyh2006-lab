@@ -1,0 +1,116 @@
+<svg width="900" height="290" viewBox="0 0 900 290" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="290" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFF9E6" />
+      <stop offset="65%" stop-color="#FFF3D6" />
+      <stop offset="100%" stop-color="#FDE8EA" />
+    </linearGradient>
+    <clipPath id="roundCard">
+      <rect x="8" y="8" width="884" height="274" rx="28" />
+    </clipPath>
+  </defs>
+
+  <rect x="8" y="8" width="884" height="274" rx="28" fill="url(#sky)" stroke="#F4B6C2" stroke-width="4" />
+
+  <g clip-path="url(#roundCard)">
+    <g fill="#FFFFFF" opacity="0.85">
+      <circle cx="150" cy="65" r="22" /><circle cx="176" cy="58" r="28" /><circle cx="204" cy="66" r="20" />
+      <circle cx="480" cy="52" r="18" /><circle cx="502" cy="46" r="24" /><circle cx="526" cy="54" r="17" />
+      <circle cx="710" cy="68" r="20" /><circle cx="734" cy="62" r="25" /><circle cx="758" cy="69" r="18" />
+    </g>
+
+    <circle cx="420" cy="72" r="32" fill="#FFE89E" opacity="0.9" />
+
+    <path d="M0 205 Q220 175 450 200 T900 190 L900 290 L0 290 Z" fill="#E8F0D8" />
+    <path d="M0 225 Q260 205 520 228 T900 215 L900 290 L0 290 Z" fill="#D5E4BE" />
+
+    <ellipse cx="445" cy="242" rx="22" ry="7" fill="#F3E6D3" />
+    <ellipse cx="495" cy="249" rx="20" ry="6" fill="#F3E6D3" />
+    <ellipse cx="545" cy="244" rx="19" ry="6" fill="#F3E6D3" />
+    <ellipse cx="595" cy="248" rx="22" ry="7" fill="#F3E6D3" />
+
+    <g fill="#E6C9A8" stroke="#C9A27E" stroke-width="1.5">
+      <rect x="28" y="166" width="12" height="52" rx="3" />
+      <rect x="64" y="166" width="12" height="52" rx="3" />
+      <rect x="100" y="166" width="12" height="52" rx="3" />
+      <rect x="136" y="166" width="12" height="52" rx="3" />
+      <rect x="172" y="166" width="12" height="52" rx="3" />
+      <rect x="208" y="166" width="12" height="52" rx="3" />
+      <rect x="244" y="166" width="12" height="52" rx="3" />
+      <rect x="280" y="166" width="12" height="52" rx="3" />
+      <rect x="24" y="178" width="272" height="8" rx="2" />
+      <rect x="24" y="198" width="272" height="8" rx="2" />
+    </g>
+
+    <rect x="40" y="220" width="110" height="36" rx="10" fill="#B58B6B" />
+    <rect x="165" y="220" width="125" height="36" rx="10" fill="#B58B6B" />
+
+    <g>
+      <path d="M62 222 C54 206 60 202 62 222 Z" fill="#77B86A" />
+      <path d="M62 222 C66 204 72 206 62 222 Z" fill="#8CC97E" />
+      <ellipse cx="62" cy="226" rx="6" ry="4" fill="#F4A261" />
+      <path d="M95 222 C87 206 93 202 95 222 Z" fill="#77B86A" />
+      <path d="M95 222 C99 204 105 206 95 222 Z" fill="#8CC97E" />
+      <ellipse cx="95" cy="226" rx="6" ry="4" fill="#F4A261" />
+      <circle cx="128" cy="224" r="9" fill="#8CC97E" />
+      <circle cx="124" cy="220" r="6" fill="#A3D997" />
+      <circle cx="132" cy="222" r="5" fill="#77B86A" />
+    </g>
+
+    <g>
+      <circle cx="190" cy="222" r="9" fill="#77B86A" />
+      <circle cx="197" cy="226" r="4" fill="#F2849E" />
+      <circle cx="184" cy="228" r="3.5" fill="#F2849E" />
+      <line x1="226" y1="228" x2="226" y2="206" stroke="#6E9E63" stroke-width="2.5" />
+      <circle cx="226" cy="202" r="4" fill="#FFE066" />
+      <circle cx="226" cy="196" r="4.5" fill="#F9B5C4" />
+      <circle cx="232" cy="202" r="4.5" fill="#F9B5C4" />
+      <circle cx="226" cy="208" r="4.5" fill="#F9B5C4" />
+      <circle cx="220" cy="202" r="4.5" fill="#F9B5C4" />
+      <line x1="262" y1="228" x2="262" y2="208" stroke="#6E9E63" stroke-width="2.5" />
+      <circle cx="262" cy="204" r="4" fill="#F2849E" />
+      <circle cx="262" cy="198" r="4.5" fill="#FFE680" />
+      <circle cx="268" cy="204" r="4.5" fill="#FFE680" />
+      <circle cx="262" cy="210" r="4.5" fill="#FFE680" />
+      <circle cx="256" cy="204" r="4.5" fill="#FFE680" />
+    </g>
+
+    <ellipse cx="732" cy="242" rx="108" ry="12" fill="#BFD1A3" opacity="0.7" />
+    <rect x="652" y="138" width="160" height="100" rx="8" fill="#FFF7EB" stroke="#D9B39E" stroke-width="2.5" />
+    <rect x="768" y="88" width="24" height="36" rx="3" fill="#F4A5B5" stroke="#D17E90" stroke-width="2" />
+    <circle cx="780" cy="74" r="7" fill="#FFFFFF" opacity="0.8" />
+    <circle cx="788" cy="60" r="9" fill="#FFFFFF" opacity="0.6" />
+    <path d="M630 144 L732 76 L834 144 Z" fill="#F29BB2" stroke="#D17E90" stroke-width="3" stroke-linejoin="round" />
+    <circle cx="652" cy="144" r="8" fill="#FFF7EB" />
+    <circle cx="672" cy="144" r="8" fill="#FFF7EB" />
+    <circle cx="692" cy="144" r="8" fill="#FFF7EB" />
+    <circle cx="712" cy="144" r="8" fill="#FFF7EB" />
+    <circle cx="732" cy="144" r="8" fill="#FFF7EB" />
+    <circle cx="752" cy="144" r="8" fill="#FFF7EB" />
+    <circle cx="772" cy="144" r="8" fill="#FFF7EB" />
+    <circle cx="792" cy="144" r="8" fill="#FFF7EB" />
+    <circle cx="812" cy="144" r="8" fill="#FFF7EB" />
+
+    <path d="M712 238 L712 192 C712 178 752 178 752 192 L752 238 Z" fill="#E8B896" stroke="#A67458" stroke-width="2" />
+    <circle cx="743" cy="212" r="3" fill="#FFE680" />
+
+    <rect x="668" y="166" width="30" height="30" rx="6" fill="#DDF0FA" stroke="#D9B39E" stroke-width="2.5" />
+    <line x1="683" y1="166" x2="683" y2="196" stroke="#FFF7EB" stroke-width="2" />
+    <line x1="668" y1="181" x2="698" y2="181" stroke="#FFF7EB" stroke-width="2" />
+    <rect x="766" y="166" width="30" height="30" rx="6" fill="#DDF0FA" stroke="#D9B39E" stroke-width="2.5" />
+    <line x1="781" y1="166" x2="781" y2="196" stroke="#FFF7EB" stroke-width="2" />
+    <line x1="766" y1="181" x2="796" y2="181" stroke="#FFF7EB" stroke-width="2" />
+
+    <circle cx="645" cy="228" r="16" fill="#8CC97E" />
+    <circle cx="635" cy="233" r="12" fill="#77B86A" />
+    <circle cx="646" cy="223" r="3" fill="#F2849E" />
+    <circle cx="818" cy="228" r="16" fill="#8CC97E" />
+    <circle cx="828" cy="233" r="12" fill="#77B86A" />
+    <circle cx="819" cy="223" r="3" fill="#FFE680" />
+
+    <rect x="255" y="88" width="390" height="106" rx="22" fill="#FFFFFF" fill-opacity="0.92" stroke="#F4B6C2" stroke-width="2.5" />
+    <text x="450" y="118" text-anchor="middle" font-family="Verdana, sans-serif" font-size="12.5" font-weight="bold" fill="#C97C8E" letter-spacing="2">WELCOME TO MY PORTFOLIO</text>
+    <text x="450" y="150" text-anchor="middle" font-family="Georgia, serif" font-size="24" font-weight="bold" fill="#5D4037">Nur Aisyah Binti Md Yusof</text>
+    <text x="450" y="176" text-anchor="middle" font-family="Verdana, sans-serif" font-size="12" fill="#8C6D62">Network &amp; Security Student · UTM</text>
+  </g>
+</svg>
