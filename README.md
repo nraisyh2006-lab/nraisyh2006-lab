@@ -32,49 +32,13 @@
 <br>
 
 <!-- 🍓 FEATURED PROJECTS -->
-<div align="center">
-  <img id="-featured-projects" src="https://capsule-render.vercel.app/api?type=soft&color=FFE89E&height=65&section=header&text=🍓%20Featured%20Projects&fontSize=24&fontColor=5D4037&fontAlignY=50" alt="Featured Projects" />
-  <p><sub><i>A collection of my academic and competition projects:</i></sub></p>
 
-  <table>
-    <tr>
-      <td align="center" width="33%">
-        <p style="font-size: 32px;">♻️</p>
-        <b>ReCraft System Website</b><br>
-        <sub><i>Competition Project</i></sub><br><br>
-        <sub>Website related to recycled creative products.</sub>
-      </td>
-      <td align="center" width="33%">
-        <p style="font-size: 32px;">🧺</p>
-        <b>Laundry Booking System</b><br>
-        <sub><i>C++ Programming</i></sub><br><br>
-        <sub>Booking system developed using C++ to manage laundry reservations.</sub>
-      </td>
-      <td align="center" width="33%">
-        <p style="font-size: 32px;">🌐</p>
-        <b>Faculty of Computing Building Network</b><br>
-        <sub><i>Networking</i></sub><br><br>
-        <sub>Network planning and configuration for the Faculty of Computing building.</sub>
-      </td>
-    </tr>
-    <tr>
-      <td align="center" width="33%">
-        <p style="font-size: 32px;">🚌</p>
-        <b>UTM Transportation System</b><br>
-        <sub><i>System Analysis &amp; Design</i></sub><br><br>
-        <sub>University transportation system analysis and design.</sub>
-      </td>
-      <td align="center" width="33%">
-        <p style="font-size: 32px;">🛗</p>
-        <b>Lift Circuit</b><br>
-        <sub><i>Digital Logic</i></sub><br><br>
-        <sub>Lift circuit design and logic implementation.</sub>
-      </td>
-      <td align="center" width="33%">
-        <!-- Ruang kosong untuk projek akan datang -->
-      </td>
-    </tr>
-  </table>
+<div align="center">
+  <img id="-featured-projects" src="https://capsule-render.vercel.app/api?type=soft&color=FFE89E&height=65&section=header&text=Featured%20Projects&fontSize=24&fontColor=5D4037&fontAlignY=50" alt="Featured Projects" width="100%" />
+
+  <p>
+    <img src="assets/projects-card.svg" alt="Featured Projects Card" width="100%" />
+  </p>
 </div>
 
 <br>
