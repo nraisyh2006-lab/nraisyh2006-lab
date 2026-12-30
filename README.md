@@ -156,12 +156,10 @@
 
 <!-- 🏆 EDUCATION & ACHIEVEMENTS -->
 <div align="center">
-  <img id="-education--achievements" src="https://capsule-render.vercel.app/api?type=soft&color=F29BB2&height=65&section=header&text=Education%20and%20Achievements&fontSize=24&fontColor=FFFFFF&fontAlignY=50" alt="Education & Achievements" />
+  <img id="-education--achievements" src="https://capsule-render.vercel.app/api?type=soft&color=F29BB2&height=65&section=header&text=Education%20and%20Achievements&fontSize=24&fontColor=FFFFFF&fontAlignY=50" alt="Education & Achievements" width="100%" />
 
   <p>
-    <img src="https://img.shields.io/badge/Universiti_Teknologi_Malaysia_(UTM)-Network_%26_Security-FFF3D6?style=for-the-badge&logo=graduation-cap&logoColor=5D4037&labelColor=F29BB2" alt="UTM" /><br>
-    <img src="https://img.shields.io/badge/Dean's_List-Semester_1-FFE89E?style=for-the-badge&logo=trophy&logoColor=5D4037&labelColor=FFF3D6" alt="Dean's List" /><br>
-    <img src="https://img.shields.io/badge/CGPA-3.94-F29BB2?style=for-the-badge&logo=star&logoColor=5D4037&labelColor=FFE89E" alt="CGPA" />
+    <img src="assets/education-card.svg" alt="Education and Achievements Card" width="100%" />
   </p>
 </div>
 
