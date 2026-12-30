@@ -80,17 +80,12 @@
 <br>
 
 <!-- 🌼 RESEARCH INTERESTS -->
+<!-- 🔬 RESEARCH INTERESTS -->
 <div align="center">
-  <img id="-research-interests" src="https://capsule-render.vercel.app/api?type=soft&color=F29BB2&height=65&section=header&text=🌼%20Research%20Interests&fontSize=24&fontColor=FFFFFF&fontAlignY=50" alt="Research Interests" />
+  <img id="-research-interests" src="https://capsule-render.vercel.app/api?type=soft&color=F29BB2&height=65&section=header&text=Research%20Interests&fontSize=24&fontColor=FFFFFF&fontAlignY=50" alt="Research Interests" width="100%" />
 
   <p>
-    <img src="https://img.shields.io/badge/Cybersecurity-F29BB2?style=for-the-badge&logoColor=white" alt="Cybersecurity" />
-    &nbsp;
-    <img src="https://img.shields.io/badge/Penetration_Testing-FFE89E?style=for-the-badge&logoColor=5D4037" alt="Penetration Testing" />
-    &nbsp;
-    <img src="https://img.shields.io/badge/Cloud_Computing-F7B7C5?style=for-the-badge&logoColor=5D4037" alt="Cloud Computing" />
-    &nbsp;
-    <img src="https://img.shields.io/badge/Digital_Forensics-FFE89E?style=for-the-badge&logoColor=5D4037" alt="Digital Forensics" />
+    <img src="assets/research-card.svg" alt="Research Interests Card" width="100%" />
   </p>
 </div>
 
