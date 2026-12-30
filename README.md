@@ -1,61 +1,197 @@
 <div align="center">
+  <img src="https://raw.githubusercontent.com/nraisyh2006-lab/nraisyh2006-lab/main/assets/banner.svg" alt="Welcome to my portfolio - Nur Aisyah Binti Md Yusof" width="100%" />
 
-<!-- 1. HERO BANNER ANIMATED: Taman (Kiri) + Rumah (Kanan) + Nama + START -->
-<img src="./assets/garden-banner.svg" alt="Welcome to my portfolio - Nur Aisyah Binti Md Yusof" width="100%" />
+  <br>
 
-<!-- 2. TULISAN BERGERAK (Animated Typing Headline) -->
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Quicksand&weight=600&size=19&duration=2800&pause=900&color=C97C8E&center=true&vCenter=true&width=680&lines=Welcome+to+my+portfolio+%E2%99%A1;Network+%26+Security+Student+%40+Universiti+Teknologi+Malaysia;Learn+%E2%80%A2+Build+%E2%80%A2+Grow+%E2%9C%A8" alt="Typing Headline" />
-</p>
+  <img src="https://readme-typing-svg.demolab.com?font=Quicksand&weight=600&size=20&duration=3000&pause=1000&color=C97C8E&center=true&vCenter=true&width=680&lines=Welcome+to+my+portfolio+%E2%99%A1;Network+%26+Security+Student+%40+UTM" alt="Typing Headline" />
 
-<!-- 3. MENU TAB (Boleh tekan untuk terus lompat ke bahagian) -->
-<p align="center">
-  <a href="#about-research"><img src="https://img.shields.io/badge/About_%26_Research-F9C6D0?style=for-the-badge&color=F9C6D0" alt="About & Research" /></a>
-  <a href="#featured-projects"><img src="https://img.shields.io/badge/Projects-FFE89E?style=for-the-badge&color=FFE89E" alt="Projects" /></a>
-  <a href="#skills-edu"><img src="https://img.shields.io/badge/Skills_%26_Edu-FFF3D6?style=for-the-badge&color=FFF3D6" alt="Skills & Education" /></a>
-  <a href="#github-stats"><img src="https://img.shields.io/badge/Stats-F9C6D0?style=for-the-badge&color=F9C6D0" alt="Stats" /></a>
-  <a href="#contact"><img src="https://img.shields.io/badge/Contact-FFE89E?style=for-the-badge&color=FFE89E" alt="Contact" /></a>
-</p>
+  <p>
+    <a href="#-about-me"><img src="https://img.shields.io/badge/ABOUT_ME-F7B7C5?style=for-the-badge&labelColor=F7B7C5" alt="About Me" /></a>
+    <a href="#-featured-projects"><img src="https://img.shields.io/badge/PROJECTS-FFE89E?style=for-the-badge&labelColor=FFE89E" alt="Projects" /></a>
+    <a href="#-research-interests"><img src="https://img.shields.io/badge/RESEARCH-F7B7C5?style=for-the-badge&labelColor=F7B7C5" alt="Research" /></a>
+    <a href="#-technical-skills"><img src="https://img.shields.io/badge/SKILLS-FFE89E?style=for-the-badge&labelColor=FFE89E" alt="Skills" /></a>
+    <a href="#-education--achievements"><img src="https://img.shields.io/badge/EDUCATION-F7B7C5?style=for-the-badge&labelColor=F7B7C5" alt="Education" /></a>
+    <a href="#-contact"><img src="https://img.shields.io/badge/CONTACT-FFE89E?style=for-the-badge&labelColor=FFE89E" alt="Contact" /></a>
+  </p>
+</div>
 
-<br/>
+---
 
-<!-- 4. ABOUT ME & RESEARCH INTERESTS (Kotak Pastel Sendiri) -->
-<a id="about-research"></a>
-<img src="./assets/card-about-research.svg" alt="About Me and Research Interests" width="98%" />
+<!-- 🌸 ABOUT ME -->
+<div align="center">
+  <img id="-about-me" src="https://capsule-render.vercel.app/api?type=soft&color=F29BB2&height=65&section=header&text=🌸%20About%20Me&fontSize=24&fontColor=FFFFFF&fontAlignY=50" alt="About Me" />
 
-<br/><br/>
+  <p>
+    Hi! I'm <b>Nur Aisyah Binti Md Yusof</b>, a <b>Network and Security</b> student at <b>Universiti Teknologi Malaysia (UTM)</b>.
+  </p>
+  <p>
+    I am interested in <b>cybersecurity, penetration testing, cloud computing, and digital forensics</b>. I enjoy learning new technologies, developing software, solving technical problems, and improving my skills through academic projects and practical experience.
+  </p>
+</div>
 
-<!-- 5. FEATURED PROJECTS (Kotak Pastel Kuning + Semua 5 Ikon Lengkap) -->
-<a id="featured-projects"></a>
-<img src="./assets/card-projects.svg" alt="Featured Projects" width="98%" />
+<br>
 
-<br/><br/>
+<!-- 🍓 FEATURED PROJECTS -->
+<div align="center">
+  <img id="-featured-projects" src="https://capsule-render.vercel.app/api?type=soft&color=FFE89E&height=65&section=header&text=🍓%20Featured%20Projects&fontSize=24&fontColor=5D4037&fontAlignY=50" alt="Featured Projects" />
+  <p><sub><i>A collection of my academic and competition projects:</i></sub></p>
 
-<!-- 6. TECHNICAL SKILLS, EDUCATION, ACHIEVEMENTS & WORK EXPERIENCE -->
-<a id="skills-edu"></a>
-<img src="./assets/card-edu-skills.svg" alt="Technical Skills, Education, Achievements and Work Experience" width="98%" />
+  <table>
+    <tr>
+      <td align="center" width="33%">
+        <p style="font-size: 32px;">♻️</p>
+        <b>ReCraft System Website</b><br>
+        <sub><i>Competition Project</i></sub><br><br>
+        <sub>Website related to recycled creative products.</sub>
+      </td>
+      <td align="center" width="33%">
+        <p style="font-size: 32px;">🧺</p>
+        <b>Laundry Booking System</b><br>
+        <sub><i>C++ Programming</i></sub><br><br>
+        <sub>Booking system developed using C++ to manage laundry reservations.</sub>
+      </td>
+      <td align="center" width="33%">
+        <p style="font-size: 32px;">🌐</p>
+        <b>Faculty of Computing Building Network</b><br>
+        <sub><i>Networking</i></sub><br><br>
+        <sub>Network planning and configuration for the Faculty of Computing building.</sub>
+      </td>
+    </tr>
+    <tr>
+      <td align="center" width="33%">
+        <p style="font-size: 32px;">🚌</p>
+        <b>UTM Transportation System</b><br>
+        <sub><i>System Analysis &amp; Design</i></sub><br><br>
+        <sub>University transportation system analysis and design.</sub>
+      </td>
+      <td align="center" width="33%">
+        <p style="font-size: 32px;">🛗</p>
+        <b>Lift Circuit</b><br>
+        <sub><i>Digital Logic</i></sub><br><br>
+        <sub>Lift circuit design and logic implementation.</sub>
+      </td>
+      <td align="center" width="33%">
+        <!-- Ruang kosong untuk projek akan datang -->
+      </td>
+    </tr>
+  </table>
+</div>
 
-<br/><br/>
+<br>
 
-<!-- 7. GITHUB STATISTICS -->
-<a id="github-stats"></a>
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=nraisyah2006-lab&show_icons=true&hide_border=true&bg_color=FFF9E6&title_color=D17E90&icon_color=F29BB2&text_color=5D4037" alt="GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nraisyah2006-lab&layout=compact&hide_border=true&bg_color=FFF9E6&title_color=D17E90&text_color=5D4037" alt="Top Languages" />
-  <br/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=nraisyah2006-lab&hide_border=true&background=FFF9E6&stroke=F4B6C2&ring=F29BB2&fire=F29BB2&currStreakNum=5D4037&sideNums=5D4037&currStreakLabel=D17E90&sideLabels=D17E90&dates=8C6D62" alt="GitHub Streak" />
-</p>
+<!-- 🌼 RESEARCH INTERESTS -->
+<div align="center">
+  <img id="-research-interests" src="https://capsule-render.vercel.app/api?type=soft&color=F29BB2&height=65&section=header&text=🌼%20Research%20Interests&fontSize=24&fontColor=FFFFFF&fontAlignY=50" alt="Research Interests" />
 
-<br/>
+  <p>
+    <img src="https://img.shields.io/badge/Cybersecurity-F29BB2?style=for-the-badge&logoColor=white" alt="Cybersecurity" />
+    &nbsp;
+    <img src="https://img.shields.io/badge/Penetration_Testing-FFE89E?style=for-the-badge&logoColor=5D4037" alt="Penetration Testing" />
+    &nbsp;
+    <img src="https://img.shields.io/badge/Cloud_Computing-F7B7C5?style=for-the-badge&logoColor=5D4037" alt="Cloud Computing" />
+    &nbsp;
+    <img src="https://img.shields.io/badge/Digital_Forensics-FFE89E?style=for-the-badge&logoColor=5D4037" alt="Digital Forensics" />
+  </p>
+</div>
 
-<!-- 8. CONTACT -->
-<a id="contact"></a>
-<p align="center">
-  <a href="mailto:nr.aisyh2006@gmail.com"><img src="https://img.shields.io/badge/Email-nr.aisyh2006%40gmail.com-F9C6D0?style=for-the-badge&logo=gmail&logoColor=5D4037&labelColor=FFF3D6" alt="Email" /></a>
-  &nbsp;
-  <a href="https://github.com/nraisyah2006-lab"><img src="https://img.shields.io/badge/GitHub-nraisyah2006--lab-FFE89E?style=for-the-badge&logo=github&logoColor=5D4037&labelColor=FFF3D6" alt="GitHub" /></a>
-  &nbsp;
-  <a href="LINKEDIN_PROFILE_URL_HERE"><img src="https://img.shields.io/badge/LinkedIn-Nur%20Aisyah%20Binti%20Md%20Yusof-F4B6C2?style=for-the-badge&logo=linkedin&logoColor=5D4037&labelColor=FFF3D6" alt="LinkedIn" /></a>
-</p>
+<br>
 
+<!-- 🍰 TECHNICAL SKILLS -->
+<div align="center">
+  <img id="-technical-skills" src="https://capsule-render.vercel.app/api?type=soft&color=FFE89E&height=65&section=header&text=🍰%20Technical%20Skills&fontSize=24&fontColor=5D4037&fontAlignY=50" alt="Technical Skills" />
+
+  <table>
+    <tr>
+      <th width="50%">💻 Programming Language</th>
+      <th width="50%">🛠️ Software &amp; Tools</th>
+    </tr>
+    <tr>
+      <td align="center" valign="top">
+        <br>
+        <img src="https://img.icons8.com/color/96/c-plus-plus-logo.png" width="42" alt="C++" />
+        &nbsp;&nbsp;&nbsp;&nbsp;
+        <img src="https://img.icons8.com/color/96/sql.png" width="42" alt="SQL" /><br>
+        <sub><b>C++</b> &nbsp;&nbsp;•&nbsp;&nbsp; <b>SQL</b></sub>
+        <br><br>
+      </td>
+      <td align="center" valign="top">
+        <br>
+        <img src="https://img.icons8.com/color/96/network.png" width="42" alt="Networking" />
+        &nbsp;&nbsp;
+        <img src="https://img.icons8.com/color/96/microsoft-office-2019.png" width="42" alt="Microsoft Office" />
+        &nbsp;&nbsp;
+        <img src="https://img.icons8.com/color/96/document--v1.png" width="42" alt="Technical Documentation" /><br>
+        <sub><b>Networking</b> &nbsp;•&nbsp; <b>MS Office</b> &nbsp;•&nbsp; <b>Tech Docs</b></sub>
+        <br><br>
+      </td>
+    </tr>
+    <tr>
+      <th>🤝 Soft Skills</th>
+      <th>🌍 Languages</th>
+    </tr>
+    <tr>
+      <td align="center" valign="top">
+        <br>
+        <img src="https://img.icons8.com/color/96/communication.png" width="42" alt="Communication" />
+        &nbsp;&nbsp;&nbsp;
+        <img src="https://img.icons8.com/color/96/conference-call.png" width="42" alt="Teamwork" /><br>
+        <sub><b>Communication</b> &nbsp;•&nbsp; <b>Teamwork</b></sub>
+        <br><br>
+      </td>
+      <td align="center" valign="top">
+        <br>
+        <img src="https://img.icons8.com/color/96/malaysia.png" width="42" alt="Malay" />
+        &nbsp;&nbsp;
+        <img src="https://img.icons8.com/color/96/great-britain.png" width="42" alt="English" />
+        &nbsp;&nbsp;
+        <img src="https://img.icons8.com/color/96/china.png" width="42" alt="Mandarin" /><br>
+        <sub><b>Malay</b> &nbsp;•&nbsp; <b>English</b> &nbsp;•&nbsp; <b>Mandarin</b></sub>
+        <br><br>
+      </td>
+    </tr>
+  </table>
+</div>
+
+<br>
+
+<!-- 🏆 EDUCATION & ACHIEVEMENTS -->
+<div align="center">
+  <img id="-education--achievements" src="https://capsule-render.vercel.app/api?type=soft&color=F29BB2&height=65&section=header&text=Education%20and%20Achievements&fontSize=24&fontColor=FFFFFF&fontAlignY=50" alt="Education & Achievements" />
+
+  <p>
+    <img src="https://img.shields.io/badge/Universiti_Teknologi_Malaysia_(UTM)-Network_%26_Security-FFF3D6?style=for-the-badge&logo=graduation-cap&logoColor=5D4037&labelColor=F29BB2" alt="UTM" /><br>
+    <img src="https://img.shields.io/badge/Dean's_List-Semester_1-FFE89E?style=for-the-badge&logo=trophy&logoColor=5D4037&labelColor=FFF3D6" alt="Dean's List" /><br>
+    <img src="https://img.shields.io/badge/CGPA-3.94-F29BB2?style=for-the-badge&logo=star&logoColor=5D4037&labelColor=FFE89E" alt="CGPA" />
+  </p>
+</div>
+
+<br>
+
+<!-- 📊 GITHUB STATISTICS -->
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=soft&color=FFE89E&height=65&section=header&text=GitHub%20Statistics&fontSize=24&fontColor=5D4037&fontAlignY=50" alt="GitHub Statistics" />
+
+  <p>
+    <img width="100%" src="https://streak-stats.demolab.com?user=nraisyh2006-lab&hide_border=true&background=FFF9E6&ring=FFE066&fire=F29BB2&currStreakLabel=D17E90&sideLabels=D17E90&currStreakNum=5D4037&sideNums=5D4037&dates=8D6E63" alt="GitHub Streak" />
+  </p>
+</div>
+
+<br>
+
+<!-- ✉️ CONTACT -->
+<div align="center">
+  <img id="-contact" src="https://capsule-render.vercel.app/api?type=soft&color=F29BB2&height=65&section=header&text=Contact&fontSize=24&fontColor=FFFFFF&fontAlignY=50" alt="Contact" />
+
+  <p>
+    <a href="mailto:nr.aisyh2006@gmail.com"><img src="https://img.shields.io/badge/Email-nr.aisyh2006%40gmail.com-F29BB2?style=for-the-badge&logo=gmail&logoColor=white&labelColor=FFF3D6" alt="Email" /></a>
+    &nbsp;
+    <a href="https://github.com/nraisyh2006-lab"><img src="https://img.shields.io/badge/GitHub-nraisyh2006--lab-FFE89E?style=for-the-badge&logo=github&logoColor=5D4037&labelColor=FFF3D6" alt="GitHub" /></a>
+    &nbsp;
+    <a href="https://github.com/nraisyh2006-lab/nraisyh2006-lab/blob/main/LINKEDIN_PROFILE_URL_HERE"><img src="https://img.shields.io/badge/LinkedIn-Nur_Aisyah_Binti_Md_Yusof-F7B7C5?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=FFF3D6" alt="LinkedIn" /></a>
+  </p>
+
+  <img src="https://capsule-render.vercel.app/api?type=soft&color=F29BB2&height=30&section=footer" alt="Contact Footer" />
+
+  <br>
+  <sub>Thank You ♥</sub>
 </div>
