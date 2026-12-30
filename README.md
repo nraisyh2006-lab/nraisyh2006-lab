@@ -37,7 +37,7 @@
   <img id="-featured-projects" src="https://capsule-render.vercel.app/api?type=soft&color=FFE89E&height=65&section=header&text=Featured%20Projects&fontSize=24&fontColor=5D4037&fontAlignY=50" alt="Featured Projects" width="100%" />
 
   <p>
-    <img src="assets/projects-card.svg" alt="Featured Projects Card" width="100%" />
+    <img src="assets/projects-card.svg?v=2" alt="Featured Projects Card" width="100%" />
   </p>
 </div>
 
