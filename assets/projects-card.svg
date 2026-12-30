@@ -1,0 +1,121 @@
+<svg width="850" height="390" viewBox="0 0 850 390" fill="none" xmlns="http://www.w3.org/2000/svg">
+  
+  <rect x="2" y="2" width="846" height="386" rx="14" fill="#FFF9E6" stroke="#FFE066" stroke-width="2">
+    <animate attributeName="stroke-opacity" values="1;0.45;1" dur="3s" repeatCount="indefinite" />
+  </rect>
+
+  
+  <line x1="283" y1="30" x2="283" y2="360" stroke="#F29BB2" stroke-width="1.5" stroke-opacity="0.45" />
+  <line x1="566" y1="30" x2="566" y2="360" stroke="#F29BB2" stroke-width="1.5" stroke-opacity="0.45" />
+  <line x1="30" y1="195" x2="820" y2="195" stroke="#F29BB2" stroke-width="1.5" stroke-opacity="0.45" />
+
+  
+  <g transform="translate(36, 46)">
+    <g>
+      <animateTransform attributeName="transform" type="scale" values="1 1; 1.06 0.94; 0.96 1.06; 1 1" dur="1.4s" repeatCount="indefinite" />
+      
+      <path d="M0 -22 C6 -12, 16 -8, 14 6 C12 16, -12 16, -14 6 C-16 -6, -8 -10, -4 -18 C-2 -14, 0 -16, 0 -22 Z" fill="#FF7043" />
+      
+      <path d="M0 -12 C4 -6, 9 -2, 8 6 C7 12, -7 12, -8 6 C-9 0, -4 -6, 0 -12 Z" fill="#FFD54F" />
+      
+      <circle cx="-4.5" cy="1" r="3" fill="#FFFFFF" />
+      <circle cx="4.5" cy="1" r="3" fill="#FFFFFF" />
+      <circle cx="-4" cy="1" r="1.4" fill="#212121" />
+      <circle cx="4" cy="1" r="1.4" fill="#212121" />
+      
+      <path d="M-3 7 Q0 10 3 7" stroke="#5D4037" stroke-width="1.5" fill="none" stroke-linecap="round" />
+    </g>
+  </g>
+
+  
+  <g transform="translate(812, 355)">
+    <g>
+      <animateTransform attributeName="transform" type="scale" values="0.96 1.06; 1 1; 1.06 0.94; 0.96 1.06" dur="1.6s" repeatCount="indefinite" />
+      <path d="M0 -22 C6 -12, 16 -8, 14 6 C12 16, -12 16, -14 6 C-16 -6, -8 -10, -4 -18 C-2 -14, 0 -16, 0 -22 Z" fill="#FF5722" />
+      <path d="M0 -12 C4 -6, 9 -2, 8 6 C7 12, -7 12, -8 6 C-9 0, -4 -6, 0 -12 Z" fill="#FFE066" />
+      <circle cx="-4.5" cy="1" r="3" fill="#FFFFFF" />
+      <circle cx="4.5" cy="1" r="3" fill="#FFFFFF" />
+      <circle cx="-4.5" cy="1" r="1.4" fill="#212121" />
+      <circle cx="4.5" cy="1" r="1.4" fill="#212121" />
+      <path d="M-3.5 7.5 Q0 11 3.5 7.5" stroke="#5D4037" stroke-width="1.5" fill="none" stroke-linecap="round" />
+    </g>
+  </g>
+
+  
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0 0; 0 -4; 0 0" dur="3s" repeatCount="indefinite" />
+    <rect x="106" y="28" width="70" height="48" rx="6" fill="#E8F5E9" stroke="#66BB6A" stroke-width="2" />
+    <rect x="106" y="28" width="70" height="12" rx="6" fill="#A5D6A7" />
+    <circle cx="115" cy="34" r="2" fill="#FFFFFF" />
+    <circle cx="122" cy="34" r="2" fill="#FFFFFF" />
+    <path d="M141 47 L149 60 H133 Z" fill="none" stroke="#2E7D32" stroke-width="2" stroke-linejoin="round" />
+    <circle cx="141" cy="56" r="2.2" fill="#43A047" />
+    <text x="141" y="102" text-anchor="middle" font-family="Quicksand, Arial, sans-serif" font-size="14" font-weight="700" fill="#B55870">ReCraft System Website</text>
+    <text x="141" y="122" text-anchor="middle" font-family="Quicksand, Arial, sans-serif" font-size="11.5" font-style="italic" fill="#D17E90">Competition Project</text>
+    <text x="141" y="144" text-anchor="middle" font-family="Quicksand, Arial, sans-serif" font-size="11" fill="#5D4037">Website related to recycled</text>
+    <text x="141" y="160" text-anchor="middle" font-family="Quicksand, Arial, sans-serif" font-size="11" fill="#5D4037">creative products.</text>
+  </g>
+
+  
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0 -4; 0 0; 0 -4" dur="3.1s" repeatCount="indefinite" />
+    <rect x="399" y="26" width="52" height="54" rx="6" fill="#FFEBF0" stroke="#F29BB2" stroke-width="2" />
+    <line x1="399" y1="38" x2="451" y2="38" stroke="#F29BB2" stroke-width="1.5" />
+    <circle cx="408" cy="32" r="2" fill="#F29BB2" />
+    <circle cx="415" cy="32" r="2" fill="#FFE066" />
+    <circle cx="425" cy="58" r="14" fill="#B3E5FC" stroke="#F29BB2" stroke-width="2" />
+    <path d="M413 59 Q425 52 437 59 A12 12 0 0 1 413 59 Z" fill="#4FC3F7" />
+    <text x="425" y="102" text-anchor="middle" font-family="Quicksand, Arial, sans-serif" font-size="14" font-weight="700" fill="#B55870">Laundry Booking System</text>
+    <text x="425" y="122" text-anchor="middle" font-family="Quicksand, Arial, sans-serif" font-size="11.5" font-style="italic" fill="#D17E90">C++ Programming</text>
+    <text x="425" y="144" text-anchor="middle" font-family="Quicksand, Arial, sans-serif" font-size="11" fill="#5D4037">Booking system developed using</text>
+    <text x="425" y="160" text-anchor="middle" font-family="Quicksand, Arial, sans-serif" font-size="11" fill="#5D4037">C++ to manage reservations.</text>
+  </g>
+
+  
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0 0; 0 -4; 0 0" dur="2.9s" repeatCount="indefinite" />
+    <rect x="684" y="34" width="48" height="44" rx="4" fill="#E3F2FD" stroke="#64B5F6" stroke-width="2" />
+    <rect x="692" y="42" width="8" height="8" fill="#90CAF9" />
+    <rect x="704" y="42" width="8" height="8" fill="#90CAF9" />
+    <rect x="716" y="42" width="8" height="8" fill="#90CAF9" />
+    <rect x="692" y="55" width="8" height="8" fill="#90CAF9" />
+    <rect x="704" y="55" width="8" height="8" fill="#90CAF9" />
+    <rect x="716" y="55" width="8" height="8" fill="#90CAF9" />
+    <path d="M698 28 Q708 20 718 28 M702 32 Q708 27 714 32" stroke="#1E88E5" stroke-width="2" fill="none" stroke-linecap="round" />
+    <text x="708" y="102" text-anchor="middle" font-family="Quicksand, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#B55870">Faculty of Computing</text>
+    <text x="708" y="118" text-anchor="middle" font-family="Quicksand, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#B55870">Building Network</text>
+    <text x="708" y="136" text-anchor="middle" font-family="Quicksand, Arial, sans-serif" font-size="11.5" font-style="italic" fill="#D17E90">Networking</text>
+    <text x="708" y="156" text-anchor="middle" font-family="Quicksand, Arial, sans-serif" font-size="11" fill="#5D4037">Network planning &amp; configuration</text>
+    <text x="708" y="170" text-anchor="middle" font-family="Quicksand, Arial, sans-serif" font-size="11" fill="#5D4037">for the Faculty of Computing.</text>
+  </g>
+
+  
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0 -4; 0 0; 0 -4" dur="3.2s" repeatCount="indefinite" />
+    <rect x="106" y="226" width="70" height="36" rx="7" fill="#FFE082" stroke="#F57C00" stroke-width="2" />
+    <rect x="114" y="233" width="16" height="12" rx="2" fill="#E3F2FD" />
+    <rect x="134" y="233" width="16" height="12" rx="2" fill="#E3F2FD" />
+    <rect x="154" y="233" width="16" height="12" rx="2" fill="#E3F2FD" />
+    <circle cx="122" cy="264" r="7" fill="#5D4037" />
+    <circle cx="122" cy="264" r="3" fill="#FFF9E6" />
+    <circle cx="160" cy="264" r="7" fill="#5D4037" />
+    <circle cx="160" cy="264" r="3" fill="#FFF9E6" />
+    <text x="141" y="295" text-anchor="middle" font-family="Quicksand, Arial, sans-serif" font-size="14" font-weight="700" fill="#B55870">UTM Transportation System</text>
+    <text x="141" y="315" text-anchor="middle" font-family="Quicksand, Arial, sans-serif" font-size="11.5" font-style="italic" fill="#D17E90">System Analysis &amp; Design</text>
+    <text x="141" y="337" text-anchor="middle" font-family="Quicksand, Arial, sans-serif" font-size="11" fill="#5D4037">University transportation system</text>
+    <text x="141" y="353" text-anchor="middle" font-family="Quicksand, Arial, sans-serif" font-size="11" fill="#5D4037">analysis and design.</text>
+  </g>
+
+  
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0 0; 0 -4; 0 0" dur="2.8s" repeatCount="indefinite" />
+    <rect x="398" y="220" width="54" height="50" rx="5" fill="#F3E5F5" stroke="#AB47BC" stroke-width="2" />
+    <line x1="425" y1="220" x2="425" y2="270" stroke="#AB47BC" stroke-width="2" />
+    <polygon points="412,240 407,248 417,248" fill="#8E24AA" />
+    <polygon points="438,250 433,242 443,242" fill="#8E24AA" />
+    <text x="425" y="295" text-anchor="middle" font-family="Quicksand, Arial, sans-serif" font-size="14" font-weight="700" fill="#B55870">Lift Circuit</text>
+    <text x="425" y="315" text-anchor="middle" font-family="Quicksand, Arial, sans-serif" font-size="11.5" font-style="italic" fill="#D17E90">Digital Logic</text>
+    <text x="425" y="337" text-anchor="middle" font-family="Quicksand, Arial, sans-serif" font-size="11" fill="#5D4037">Lift circuit design and</text>
+    <text x="425" y="353" text-anchor="middle" font-family="Quicksand, Arial, sans-serif" font-size="11" fill="#5D4037">logic implementation.</text>
+  </g>
+</svg>
