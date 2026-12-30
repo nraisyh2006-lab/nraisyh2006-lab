@@ -1,28 +1,24 @@
 <svg width="850" height="390" viewBox="0 0 850 390" fill="none" xmlns="http://www.w3.org/2000/svg">
   
-  <rect x="2" y="2" width="846" height="386" rx="14" fill="#FFF9E6" stroke="#FFE066" stroke-width="2">
+  <rect x="2" y="2" width="846" height="386" rx="14" fill="#FFEBF0" stroke="#F29BB2" stroke-width="2">
     <animate attributeName="stroke-opacity" values="1;0.45;1" dur="3s" repeatCount="indefinite" />
   </rect>
 
   
-  <line x1="283" y1="30" x2="283" y2="360" stroke="#F29BB2" stroke-width="1.5" stroke-opacity="0.45" />
-  <line x1="566" y1="30" x2="566" y2="360" stroke="#F29BB2" stroke-width="1.5" stroke-opacity="0.45" />
-  <line x1="30" y1="195" x2="820" y2="195" stroke="#F29BB2" stroke-width="1.5" stroke-opacity="0.45" />
+  <line x1="283" y1="30" x2="283" y2="360" stroke="#D17E90" stroke-width="1.5" stroke-opacity="0.4" />
+  <line x1="566" y1="30" x2="566" y2="360" stroke="#D17E90" stroke-width="1.5" stroke-opacity="0.4" />
+  <line x1="30" y1="195" x2="820" y2="195" stroke="#D17E90" stroke-width="1.5" stroke-opacity="0.4" />
 
   
   <g transform="translate(36, 46)">
     <g>
       <animateTransform attributeName="transform" type="scale" values="1 1; 1.06 0.94; 0.96 1.06; 1 1" dur="1.4s" repeatCount="indefinite" />
-      
       <path d="M0 -22 C6 -12, 16 -8, 14 6 C12 16, -12 16, -14 6 C-16 -6, -8 -10, -4 -18 C-2 -14, 0 -16, 0 -22 Z" fill="#FF7043" />
-      
       <path d="M0 -12 C4 -6, 9 -2, 8 6 C7 12, -7 12, -8 6 C-9 0, -4 -6, 0 -12 Z" fill="#FFD54F" />
-      
       <circle cx="-4.5" cy="1" r="3" fill="#FFFFFF" />
       <circle cx="4.5" cy="1" r="3" fill="#FFFFFF" />
       <circle cx="-4" cy="1" r="1.4" fill="#212121" />
       <circle cx="4" cy="1" r="1.4" fill="#212121" />
-      
       <path d="M-3 7 Q0 10 3 7" stroke="#5D4037" stroke-width="1.5" fill="none" stroke-linecap="round" />
     </g>
   </g>
@@ -59,7 +55,7 @@
   
   <g>
     <animateTransform attributeName="transform" type="translate" values="0 -4; 0 0; 0 -4" dur="3.1s" repeatCount="indefinite" />
-    <rect x="399" y="26" width="52" height="54" rx="6" fill="#FFEBF0" stroke="#F29BB2" stroke-width="2" />
+    <rect x="399" y="26" width="52" height="54" rx="6" fill="#FFFFFF" stroke="#F29BB2" stroke-width="2" />
     <line x1="399" y1="38" x2="451" y2="38" stroke="#F29BB2" stroke-width="1.5" />
     <circle cx="408" cy="32" r="2" fill="#F29BB2" />
     <circle cx="415" cy="32" r="2" fill="#FFE066" />
