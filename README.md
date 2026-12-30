@@ -1,4 +1,4 @@
-## Hi there 👋
+<img width="1402" height="1122" alt="image" src="https://github.com/user-attachments/assets/83a462bd-37e3-4f99-8c71-999fb9fcc8de" />## Hi there 👋
 
 <!--
 **nraisyh2006-lab/nraisyh2006-lab** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
@@ -13,3 +13,4 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
