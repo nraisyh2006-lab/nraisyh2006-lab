@@ -186,4 +186,58 @@
   <tr>
     <td width="60%" valign="top">
       <b>Universiti Teknologi Malaysia (UTM)</b><br/>
-      <i>Network and
+      <i>Network and Security</i><br/><br/>
+      Focused on networking fundamentals, system analysis and design, digital logic, and cybersecurity.
+    </td>
+    <td width="40%" align="center" valign="middle">
+      <img src="https://img.shields.io/badge/Dean's_List-Semester_1-F4B6C2?style=for-the-badge&labelColor=FFF3D6&color=F4B6C2" alt="Dean's List" /><br/><br/>
+      <img src="https://img.shields.io/badge/CGPA-3.94-FFE89E?style=for-the-badge&labelColor=FFF3D6&color=FFE89E" alt="CGPA 3.94" />
+    </td>
+  </tr>
+</table>
+
+<br/>
+
+<!-- WORK EXPERIENCE -->
+<a id="work-experience"></a>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:F9C6D0,100:FFF3D6&height=52&text=%F0%9F%8F%A1%20WORK%20EXPERIENCE%20%F0%9F%8F%A1&fontSize=22&fontColor=5D4037&fontAlignY=55" width="94%" alt="Work Experience" />
+
+<table width="94%">
+  <tr>
+    <td width="33%" align="center"><b>Zurista</b><br/><sub>Part-Time Staff</sub></td>
+    <td width="33%" align="center"><b>Baskin Robbins</b><br/><sub>Staff</sub></td>
+    <td width="33%" align="center"><b>Data Entry</b><br/><sub>Data Entry Assistant</sub></td>
+  </tr>
+</table>
+
+<br/>
+
+<!-- GITHUB STATISTICS -->
+<a id="github-statistics"></a>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:FFE89E,100:FFF3D6&height=52&text=%F0%9F%93%8A%20GITHUB%20STATISTICS%20%F0%9F%93%8A&fontSize=22&fontColor=5D4037&fontAlignY=55" width="94%" alt="GitHub Statistics" />
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=nraisyah2006-lab&show_icons=true&hide_border=true&bg_color=FFF9E6&title_color=D17E90&icon_color=F29BB2&text_color=5D4037&ring_color=FFE066" alt="Aisyah's GitHub Stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nraisyah2006-lab&layout=compact&hide_border=true&bg_color=FFF9E6&title_color=D17E90&text_color=5D4037" alt="Top Languages" />
+  <br/>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=nraisyah2006-lab&hide_border=true&background=FFF9E6&stroke=F4B6C2&ring=F29BB2&fire=F29BB2&currStreakNum=5D4037&sideNums=5D4037&currStreakLabel=D17E90&sideLabels=D17E90&dates=8C6D62" alt="GitHub Streak" />
+</p>
+
+<br/>
+
+<!-- CONTACT -->
+<a id="contact"></a>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:F9C6D0,100:FFE89E&height=52&text=%E2%9C%89%EF%B8%8F%20CONTACT%20ME%20%E2%9C%89%EF%B8%8F&fontSize=22&fontColor=5D4037&fontAlignY=55" width="94%" alt="Contact" />
+
+<p align="center">
+  <a href="mailto:nr.aisyh2006@gmail.com"><img src="https://img.shields.io/badge/Email-nr.aisyh2006%40gmail.com-F9C6D0?style=for-the-badge&logo=gmail&logoColor=5D4037&labelColor=FFF3D6" alt="Email" /></a>
+  &nbsp;
+  <a href="https://github.com/nraisyah2006-lab"><img src="https://img.shields.io/badge/GitHub-nraisyah2006--lab-FFE89E?style=for-the-badge&logo=github&logoColor=5D4037&labelColor=FFF3D6" alt="GitHub" /></a>
+  &nbsp;
+  <a href="LINKEDIN_PROFILE_URL_HERE"><img src="https://img.shields.io/badge/LinkedIn-Nur%20Aisyah%20Binti%20Md%20Yusof-F4B6C2?style=for-the-badge&logo=linkedin&logoColor=5D4037&labelColor=FFF3D6" alt="LinkedIn" /></a>
+</p>
+
+<!-- FOOTER -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:F9C6D0,50:FFF3D6,100:FFE89E&height=115&section=footer&text=Let's%20connect!%20%E2%99%A1&fontSize=18&fontColor=5D4037&fontAlignY=72" alt="Footer Banner" />
+
+</div>
