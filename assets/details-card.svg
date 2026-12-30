@@ -1,0 +1,120 @@
+<svg width="900" height="860" viewBox="0 0 900 860" fill="none" xmlns="http://www.w3.org/2000/svg">
+  
+  <rect x="4" y="4" width="892" height="852" rx="28" fill="#FFF9EC" stroke="#F4B6C2" stroke-width="4" />
+
+  
+  <rect x="30" y="28" width="840" height="118" rx="22" fill="#FFF0F3" stroke="#F4B6C2" stroke-width="2.5" />
+  <rect x="52" y="14" width="160" height="32" rx="16" fill="#F9C6D0" stroke="#D17E90" stroke-width="2" />
+  <text x="132" y="35" text-anchor="middle" font-family="Verdana, sans-serif" font-size="13" font-weight="bold" fill="#5D4037">ABOUT ME</text>
+  <text x="60" y="72" font-family="Verdana, sans-serif" font-size="14" fill="#5D4037">Hi! I'm Nur Aisyah Binti Md Yusof — a Network and Security student at Universiti Teknologi Malaysia (UTM).</text>
+  <text x="60" y="96" font-family="Verdana, sans-serif" font-size="13.5" fill="#7A5A50">I am passionate about cybersecurity, penetration testing, cloud computing, and digital forensics.</text>
+  <text x="60" y="120" font-family="Verdana, sans-serif" font-size="13.5" fill="#7A5A50">I enjoy learning new technologies, building software, and growing through academic &amp; practical projects.</text>
+
+  
+  <g transform="translate(828, 92)">
+    <circle cx="0" cy="-10" r="6" fill="#F9B5C4" /><circle cx="10" cy="-3" r="6" fill="#F9B5C4" />
+    <circle cx="6" cy="9" r="6" fill="#F9B5C4" /><circle cx="-6" cy="9" r="6" fill="#F9B5C4" />
+    <circle cx="-10" cy="-3" r="6" fill="#F9B5C4" /><circle cx="0" cy="0" r="5" fill="#FFE066" />
+  </g>
+
+  
+  <rect x="30" y="176" width="840" height="270" rx="22" fill="#FFF7DC" stroke="#FFE08A" stroke-width="2.5" />
+  <rect x="52" y="162" width="215" height="32" rx="16" fill="#FFE89E" stroke="#D9B44A" stroke-width="2" />
+  <text x="159" y="183" text-anchor="middle" font-family="Verdana, sans-serif" font-size="13" font-weight="bold" fill="#5D4037">FEATURED PROJECTS</text>
+
+  
+  <rect x="52" y="210" width="252" height="106" rx="16" fill="#FFFFFF" stroke="#F4B6C2" stroke-width="2" />
+  
+  <rect x="154" y="222" width="48" height="30" rx="4" fill="#F9C6D0" stroke="#5D4037" stroke-width="2" />
+  <line x1="146" y1="255" x2="210" y2="255" stroke="#5D4037" stroke-width="3" stroke-linecap="round" />
+  <text x="178" y="276" text-anchor="middle" font-family="Verdana, sans-serif" font-size="12.5" font-weight="bold" fill="#5D4037">ReCraft System Website</text>
+  <text x="178" y="294" text-anchor="middle" font-family="Verdana, sans-serif" font-size="10.5" fill="#8C6D62">Competition · Recycled products</text>
+  <text x="178" y="308" text-anchor="middle" font-family="Verdana, sans-serif" font-size="10.5" fill="#C97C8E">Web Development</text>
+
+  
+  <rect x="324" y="210" width="252" height="106" rx="16" fill="#FFFFFF" stroke="#F4B6C2" stroke-width="2" />
+  
+  <rect x="430" y="219" width="40" height="40" rx="6" fill="#FFF3D6" stroke="#5D4037" stroke-width="2" />
+  <circle cx="450" cy="242" r="11" fill="#DDF0FA" stroke="#5D4037" stroke-width="2" />
+  <circle cx="439" cy="226" r="2.2" fill="#F2849E" /><circle cx="446" cy="226" r="2.2" fill="#FFE066" />
+  <text x="450" y="276" text-anchor="middle" font-family="Verdana, sans-serif" font-size="12.5" font-weight="bold" fill="#5D4037">Laundry Booking System</text>
+  <text x="450" y="294" text-anchor="middle" font-family="Verdana, sans-serif" font-size="10.5" fill="#8C6D62">C++ Programming Project</text>
+  <text x="450" y="308" text-anchor="middle" font-family="Verdana, sans-serif" font-size="10.5" fill="#C97C8E">Service Reservation System</text>
+
+  
+  <rect x="596" y="210" width="252" height="106" rx="16" fill="#FFFFFF" stroke="#F4B6C2" stroke-width="2" />
+  
+  <rect x="698" y="238" width="48" height="18" rx="4" fill="#F9C6D0" stroke="#5D4037" stroke-width="2" />
+  <line x1="708" y1="238" x2="704" y2="222" stroke="#5D4037" stroke-width="2.5" stroke-linecap="round" />
+  <line x1="736" y1="238" x2="740" y2="222" stroke="#5D4037" stroke-width="2.5" stroke-linecap="round" />
+  <circle cx="712" cy="247" r="2.2" fill="#FFE066" /><circle cx="722" cy="247" r="2.2" fill="#8CC97E" />
+  <text x="722" y="276" text-anchor="middle" font-family="Verdana, sans-serif" font-size="12.5" font-weight="bold" fill="#5D4037">FC Building Network</text>
+  <text x="722" y="294" text-anchor="middle" font-family="Verdana, sans-serif" font-size="10.5" fill="#8C6D62">Networking Planning &amp; Config</text>
+  <text x="722" y="308" text-anchor="middle" font-family="Verdana, sans-serif" font-size="10.5" fill="#C97C8E">Faculty of Computing</text>
+
+  
+  <rect x="135" y="328" width="300" height="102" rx="16" fill="#FFFFFF" stroke="#FFE08A" stroke-width="2" />
+  
+  <rect x="255" y="340" width="60" height="32" rx="6" fill="#FFE89E" stroke="#5D4037" stroke-width="2" />
+  <rect x="262" y="345" width="16" height="12" rx="2" fill="#DDF0FA" />
+  <rect x="282" y="345" width="16" height="12" rx="2" fill="#DDF0FA" />
+  <circle cx="269" cy="374" r="5" fill="#5D4037" /><circle cx="301" cy="374" r="5" fill="#5D4037" />
+  <text x="285" y="396" text-anchor="middle" font-family="Verdana, sans-serif" font-size="12.5" font-weight="bold" fill="#5D4037">UTM Transportation System</text>
+  <text x="285" y="414" text-anchor="middle" font-family="Verdana, sans-serif" font-size="10.5" fill="#8C6D62">System Analysis &amp; Design · University</text>
+
+  
+  <rect x="465" y="328" width="300" height="102" rx="16" fill="#FFFFFF" stroke="#FFE08A" stroke-width="2" />
+  
+  <rect x="595" y="338" width="40" height="38" rx="4" fill="#F9C6D0" stroke="#5D4037" stroke-width="2" />
+  <line x1="615" y1="338" x2="615" y2="376" stroke="#5D4037" stroke-width="2" />
+  <text x="615" y="396" text-anchor="middle" font-family="Verdana, sans-serif" font-size="12.5" font-weight="bold" fill="#5D4037">Lift Circuit</text>
+  <text x="615" y="414" text-anchor="middle" font-family="Verdana, sans-serif" font-size="10.5" fill="#8C6D62">Digital Logic Design &amp; Implementation</text>
+
+  
+  
+  <rect x="30" y="476" width="408" height="175" rx="22" fill="#FFF0F3" stroke="#F4B6C2" stroke-width="2.5" />
+  <rect x="52" y="462" width="185" height="32" rx="16" fill="#F9C6D0" stroke="#D17E90" stroke-width="2" />
+  <text x="144" y="483" text-anchor="middle" font-family="Verdana, sans-serif" font-size="12.5" font-weight="bold" fill="#5D4037">TECHNICAL SKILLS</text>
+  <text x="58" y="522" font-family="Verdana, sans-serif" font-size="13" font-weight="bold" fill="#5D4037">• C++ &amp; SQL</text>
+  <text x="58" y="548" font-family="Verdana, sans-serif" font-size="13" fill="#7A5A50">• Networking &amp; Microsoft Office</text>
+  <text x="58" y="574" font-family="Verdana, sans-serif" font-size="13" fill="#7A5A50">• Technical Documentation</text>
+  <text x="58" y="600" font-family="Verdana, sans-serif" font-size="13" fill="#7A5A50">• Communication &amp; Teamwork</text>
+  <text x="58" y="630" font-family="Verdana, sans-serif" font-size="12" font-weight="bold" fill="#C97C8E">Languages: Malay · English · Mandarin</text>
+
+  
+  <rect x="462" y="476" width="408" height="175" rx="22" fill="#FFF7DC" stroke="#FFE08A" stroke-width="2.5" />
+  <rect x="484" y="462" width="205" height="32" rx="16" fill="#FFE89E" stroke="#D9B44A" stroke-width="2" />
+  <text x="586" y="483" text-anchor="middle" font-family="Verdana, sans-serif" font-size="12.5" font-weight="bold" fill="#5D4037">RESEARCH INTERESTS</text>
+
+  <rect x="488" y="516" width="168" height="44" rx="14" fill="#FFFFFF" stroke="#F4B6C2" stroke-width="2" />
+  <text x="572" y="543" text-anchor="middle" font-family="Verdana, sans-serif" font-size="12.5" font-weight="bold" fill="#5D4037">Cybersecurity</text>
+
+  <rect x="676" y="516" width="168" height="44" rx="14" fill="#FFFFFF" stroke="#F4B6C2" stroke-width="2" />
+  <text x="760" y="543" text-anchor="middle" font-family="Verdana, sans-serif" font-size="12" font-weight="bold" fill="#5D4037">Penetration Testing</text>
+
+  <rect x="488" y="576" width="168" height="44" rx="14" fill="#FFFFFF" stroke="#FFE08A" stroke-width="2" />
+  <text x="572" y="603" text-anchor="middle" font-family="Verdana, sans-serif" font-size="12.5" font-weight="bold" fill="#5D4037">Cloud Computing</text>
+
+  <rect x="676" y="576" width="168" height="44" rx="14" fill="#FFFFFF" stroke="#FFE08A" stroke-width="2" />
+  <text x="760" y="603" text-anchor="middle" font-family="Verdana, sans-serif" font-size="12.5" font-weight="bold" fill="#5D4037">Digital Forensics</text>
+
+  
+  
+  <rect x="30" y="681" width="408" height="146" rx="22" fill="#FFF7DC" stroke="#FFE08A" stroke-width="2.5" />
+  <rect x="52" y="667" width="235" height="32" rx="16" fill="#FFE89E" stroke="#D9B44A" stroke-width="2" />
+  <text x="169" y="688" text-anchor="middle" font-family="Verdana, sans-serif" font-size="12" font-weight="bold" fill="#5D4037">EDUCATION &amp; ACHIEVEMENTS</text>
+  <text x="58" y="728" font-family="Verdana, sans-serif" font-size="13.5" font-weight="bold" fill="#5D4037">Universiti Teknologi Malaysia (UTM)</text>
+  <text x="58" y="750" font-family="Verdana, sans-serif" font-size="12.5" fill="#7A5A50">Network and Security</text>
+  <rect x="58" y="768" width="180" height="36" rx="12" fill="#F9C6D0" />
+  <text x="148" y="791" text-anchor="middle" font-family="Verdana, sans-serif" font-size="12" font-weight="bold" fill="#5D4037">Dean's List (Sem 1)</text>
+  <rect x="252" y="768" width="140" height="36" rx="12" fill="#FFE89E" stroke="#D9B44A" stroke-width="1.5" />
+  <text x="322" y="791" text-anchor="middle" font-family="Verdana, sans-serif" font-size="12.5" font-weight="bold" fill="#5D4037">CGPA: 3.94</text>
+
+  
+  <rect x="462" y="681" width="408" height="146" rx="22" fill="#FFF0F3" stroke="#F4B6C2" stroke-width="2.5" />
+  <rect x="484" y="667" width="185" height="32" rx="16" fill="#F9C6D0" stroke="#D17E90" stroke-width="2" />
+  <text x="576" y="688" text-anchor="middle" font-family="Verdana, sans-serif" font-size="12.5" font-weight="bold" fill="#5D4037">WORK EXPERIENCE</text>
+  <text x="492" y="732" font-family="Verdana, sans-serif" font-size="13.5" font-weight="bold" fill="#5D4037">• Zurista — Part-Time Staff</text>
+  <text x="492" y="764" font-family="Verdana, sans-serif" font-size="13.5" font-weight="bold" fill="#5D4037">• Baskin Robbins — Staff</text>
+  <text x="492" y="796" font-family="Verdana, sans-serif" font-size="13.5" font-weight="bold" fill="#5D4037">• Data Entry — Data Entry Assistant</text>
+</svg>
